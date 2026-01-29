@@ -1,0 +1,53 @@
+{
+  "id": "qftff-assets",
+  "title": "QftFF assets",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "chapter-1",
+      "label": "Chapter 1",
+      "path": "packs/chapter-1",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "chapter-2",
+      "label": "Chapter 2",
+      "path": "packs/chapter-2",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "chapter-3",
+      "label": "Chapter 3",
+      "path": "packs/chapter-3",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "description": "","url": "https://github.com/molotgor/qftff-assets",
+  "manifest": "https://raw.githubusercontent.com/molotgor/qftff-assets/master/module.json",
+  "download": "https://github.com/molotgor/qftff-assets/archive/refs/heads/master.zip"
+}
